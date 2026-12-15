@@ -3,7 +3,7 @@
 ##### <div align="center">Dipping into business strategy and digitalization.</div>
 ###### <div align="center">Software should be accessible to everyone, strong supporter of OpenSource initiatives.</div>  
 
-- 🔭 I’m currently working on various projects in Vienna & on my Spanish skills
+- 🔭 I’m currently working on parental leave & spending most of my time with my family.
   
 
 - 🌱 I’m a dad to a newborn daughter.
